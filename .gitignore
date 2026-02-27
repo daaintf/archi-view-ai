@@ -1,0 +1,10 @@
+.env
+renders/
+captures/
+__pycache__/
+*.pyc
+.claude/
+test_input.jpg
+*.egg-info/
+dist/
+build/
